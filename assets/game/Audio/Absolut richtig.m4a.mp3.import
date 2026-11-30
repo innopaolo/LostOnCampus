@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dkdditgg7tns5"
+path="res://.godot/imported/Absolut richtig.m4a.mp3-f6d5e02ddc385921fef7871ef252a1ee.mp3str"
+
+[deps]
+
+source_file="res://assets/game/Audio/Absolut richtig.m4a.mp3"
+dest_files=["res://.godot/imported/Absolut richtig.m4a.mp3-f6d5e02ddc385921fef7871ef252a1ee.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

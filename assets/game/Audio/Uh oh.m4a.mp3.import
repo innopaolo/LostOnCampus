@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://bqlm7wtxnx2nn"
+path="res://.godot/imported/Uh oh.m4a.mp3-9fd76bc7c0facd65fa02fab4835a8599.mp3str"
+
+[deps]
+
+source_file="res://assets/game/Audio/Uh oh.m4a.mp3"
+dest_files=["res://.godot/imported/Uh oh.m4a.mp3-9fd76bc7c0facd65fa02fab4835a8599.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

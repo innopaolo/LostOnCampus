@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cgy2hgodf6x74"
+path="res://.godot/imported/Thank you.m4a.mp3-affa0a5be8fce79594c63659effda6eb.mp3str"
+
+[deps]
+
+source_file="res://assets/game/Audio/Thank you.m4a.mp3"
+dest_files=["res://.godot/imported/Thank you.m4a.mp3-affa0a5be8fce79594c63659effda6eb.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
